@@ -1,0 +1,91 @@
+{
+  "project_info": {
+    "project_number": "878123592915",
+    "firebase_url": "https://nowride-4c570-default-rtdb.firebaseio.com",
+    "project_id": "nowride-4c570",
+    "storage_bucket": "nowride-4c570.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:878123592915:android:ccf101b85f64fab1d13826",
+        "android_client_info": {
+          "package_name": "com.tjh.driver"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "878123592915-r2v8dt1j4e2iudreuckqmsahecu84k3s.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.tjh.driver",
+            "certificate_hash": "3ab6eb7fb49189fa2822338ba848dffab2423769"
+          }
+        },
+        {
+          "client_id": "878123592915-jlle5lf8fhtecofevru1cqk0e2p9vh8e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKj_7AGbGsaVHHlRLiNDuiZ6mrj6SqfZU"
+        },
+        {
+          "current_key": "AIzaSyCE09bPWaMlq7DHngOym6x2D7H8-pB0VOU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "878123592915-jlle5lf8fhtecofevru1cqk0e2p9vh8e.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:878123592915:android:9dde668497a0f35bd13826",
+        "android_client_info": {
+          "package_name": "com.tjh.ride"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "878123592915-mgh52m55ob4ekqqqa9tkdf1pdno5ft6m.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.tjh.ride",
+            "certificate_hash": "974cc14ad79b1bf43f5e4b9f2f4f20da24e4431a"
+          }
+        },
+        {
+          "client_id": "878123592915-jlle5lf8fhtecofevru1cqk0e2p9vh8e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKj_7AGbGsaVHHlRLiNDuiZ6mrj6SqfZU"
+        },
+        {
+          "current_key": "AIzaSyCE09bPWaMlq7DHngOym6x2D7H8-pB0VOU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "878123592915-jlle5lf8fhtecofevru1cqk0e2p9vh8e.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

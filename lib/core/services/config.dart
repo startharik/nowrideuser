@@ -1,0 +1,46 @@
+class Config {
+
+  static const googleKey = "AIzaSyCE09bPWaMlq7DHngOym6x2D7H8-pB0VOU";
+  static const String oneSiginalAppid = 'c3e3ff66-5ef5-4ef0-af64-0ce1bd74e0b9';
+  static const String oneSiginalApiKey = 'os_v2_app_ypr76zs66vhpbl3ebtq325haxh74afbosz7udguojdwrmkm4zibty4gzonjqlfebaimuaid2pa4y2ojzswhxzt6ctxm3jagrotboe2q';
+
+
+// Temporary base domain URL for setup (please add your final URL here)
+  static const String baseDomain = 'https://ride.lepromart.com';
+// Do not change any code below this line. ==================================================
+
+static const String version = '/api/v1/';
+static const String bearerVersion = '/api/';
+static const String baseUrl = '$baseDomain$version';
+static const String baseUrlForBearer = '$baseDomain$bearerVersion';
+static const String secretKey = '49382716504938271650493827165049';
+  static const String generateToken = 'generateToken';
+  static const String registerUser = 'userRegister';
+  static const String socialLogin = 'socialLogin';
+  static const String verifyResetToken = 'verifyResetToken';
+  static const String fcmUpdate = 'fcmUpdate';
+  static const String otpVerification = 'otpVerification';
+  static const String resendTokenEmailChange = 'ResendTokenEmailChange';
+  static const String updateBookingStatusByUser = 'updateBookingStatusByUser';
+  static const String resendOtp = 'ResendOtp';
+  static const String changeEmail = 'changeEmail';
+  static const String sendMobileLoginOtp = 'sendMobileLoginOtp';
+  static const String checkEmail = 'checkEmail';
+  static const String userMobileLogin = 'userMobileLogin';
+  static const String getAllCategories = 'getAllCategories';
+  static const String checkMobileNumber = 'checkMobileNumber';
+  static const String changeMobileNumber = 'changeMobileNumber';
+  static const String getItemPrices = 'getItemPrices';
+  static const String bookItem = 'bookItem';
+  static const String giveReviewByUser = 'giveReviewByUser';
+  static const String updatePaymentStatusByUser = 'updatePaymentStatusByUser';
+  static const String bookingRecord = 'bookingRecord';
+  static const String deleteAccount = 'deleteAccount';
+  static const String editProfile = 'editProfile';
+  static const String uploadProfileImage = 'uploadProfileImage';
+  static const String getgeneralSettings = 'getgeneralSettings';
+  static const String staticPage = 'StaticPage';
+
+
+
+}
